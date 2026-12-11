@@ -1,0 +1,9 @@
+<resources>
+    <color name="ink">#07090D</color>
+    <color name="ic_bg">#4F8CFF</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:statusBarColor">@color/ink</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+    </style>
+</resources>
